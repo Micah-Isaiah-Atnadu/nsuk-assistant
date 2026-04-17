@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>FAQ | NSUK Chatbot</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400;1,6..72,600&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface": "#f7faf8",
+                        "surface-tint": "#0b6d3b",
+                        "on-secondary-container": "#6e5700",
+                        "on-tertiary-container": "#a4e0b7",
+                        "surface-container-highest": "#e0e3e1",
+                        "on-primary-fixed-variant": "#00522a",
+                        "tertiary-container": "#2c6545",
+                        "on-primary-container": "#8ee4a6",
+                        "background": "#f7faf8",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed": "#b4f0c7",
+                        "inverse-on-surface": "#eef1ef",
+                        "on-tertiary-fixed": "#002110",
+                        "secondary-container": "#fecb00",
+                        "on-tertiary": "#ffffff",
+                        "secondary-fixed-dim": "#f1c100",
+                        "secondary": "#745b00",
+                        "inverse-surface": "#2d3130",
+                        "on-surface-variant": "#3f4940",
+                        "secondary-fixed": "#ffe08b",
+                        "surface-container-low": "#f1f4f2",
+                        "on-primary-fixed": "#00210e",
+                        "primary-container": "#006837",
+                        "tertiary": "#104d2f",
+                        "on-error": "#ffffff",
+                        "outline": "#6f7a70",
+                        "surface-bright": "#f7faf8",
+                        "tertiary-fixed-dim": "#98d4ac",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#83d99c",
+                        "surface-container": "#ebefed",
+                        "primary": "#004d27",
+                        "error-container": "#ffdad6",
+                        "outline-variant": "#bec9be",
+                        "on-surface": "#181c1b",
+                        "on-primary": "#ffffff",
+                        "on-secondary-fixed-variant": "#584400",
+                        "on-secondary-fixed": "#241a00",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#165132",
+                        "on-background": "#181c1b",
+                        "surface-variant": "#e0e3e1",
+                        "surface-dim": "#d7dbd9",
+                        "primary-fixed-dim": "#83d99c",
+                        "primary-fixed": "#9ef6b6",
+                        "surface-container-high": "#e6e9e7"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Manrope"],
+                        "body": ["Newsreader"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .signature-gradient {
+            background: linear-gradient(135deg, #004d27 0%, #006837 100%);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body flex flex-col min-h-screen">
+    <header class="w-full sticky top-0 z-50 bg-[#f7faf8]/90 backdrop-blur-md border-b border-surface-container-high">
+        <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+            <div class="flex items-center gap-3">
+                <span class="material-symbols-outlined text-[#004d27]" data-icon="account_balance">account_balance</span>
+                <h1 class="text-xl font-extrabold text-[#004d27] tracking-tighter font-headline">NSUK Chatbot</h1>
+            </div>
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="index.html" class="font-headline font-bold text-sm text-on-surface-variant hover:text-primary transition-colors">Home</a>
+                <a href="chat.html" class="font-headline font-bold text-sm text-on-surface-variant hover:text-primary transition-colors">Chat</a>
+                <a href="faq.html" class="font-headline font-bold text-sm text-primary hover:text-primary-container transition-colors">FAQ</a>
+                <a href="about.html" class="font-headline font-bold text-sm text-on-surface-variant hover:text-primary transition-colors">About</a>
+            </nav>
+            <div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-high">
+                <img alt="NSUK University Seal" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvuYZXdy8I_77iLv2SHVa2YBDcm0GzlRpV7zumupgJpxUjGQCgFkmt45owFPd36c44ItGooODU4eXYbBFy-RMqtXcZGMvy-vmk0LhCSer3SQmrlnFIjC78H1Ex_5Pt9go41cJNTBsuTQdDe1nrq5rgbg9g-Z5UtkT5CE_Wke7r0o6xVNzx_C3BbSi5zItLXFuS4CBc6g4PAPcbX6JhXBOVc2PhURAORDX2ILk9ViVY5Y87trC42bjVRfpi4exvW_1vHLPfT7Lr81A"/>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow py-20 px-4 md:px-8">
+        <div class="max-w-4xl mx-auto">
+            <header class="text-center mb-16">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container text-xs font-label font-bold uppercase tracking-widest mb-6">
+                    <span class="w-2 h-2 rounded-full bg-secondary"></span>
+                    Support Center
+                </div>
+                <h2 class="text-4xl md:text-5xl font-headline font-extrabold text-primary tracking-tight mb-4">Frequently Asked Questions</h2>
+                <p class="text-lg text-on-surface-variant italic font-body">Find instant answers to common administrative and academic inquiries.</p>
+                
+                <div class="mt-10 relative max-w-2xl mx-auto">
+                    <span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-on-surface-variant">search</span>
+                    <input type="text" id="faq-search" placeholder="Search for answers..." class="w-full bg-surface-container-lowest border-2 border-surface-container-high rounded-2xl pl-12 pr-6 py-4 outline-none focus:border-primary transition-all font-body text-lg shadow-sm">
+                </div>
+            </header>
+
+            <div class="flex flex-wrap justify-center gap-4 mb-12">
+                <button class="faq-filter active bg-primary text-on-primary px-6 py-2 rounded-full font-headline font-bold text-sm transition-all" data-category="all">All</button>
+                <button class="faq-filter bg-surface-container-high text-on-surface-variant px-6 py-2 rounded-full font-headline font-bold text-sm transition-all hover:bg-surface-container-highest" data-category="admission">Admission</button>
+                <button class="faq-filter bg-surface-container-high text-on-surface-variant px-6 py-2 rounded-full font-headline font-bold text-sm transition-all hover:bg-surface-container-highest" data-category="finance">Finance</button>
+                <button class="faq-filter bg-surface-container-high text-on-surface-variant px-6 py-2 rounded-full font-headline font-bold text-sm transition-all hover:bg-surface-container-highest" data-category="academic">Academic</button>
+            </div>
+
+            <div id="faq-container" class="space-y-4">
+                <!-- Admission -->
+                <div class="faq-item group" data-category="admission">
+                    <button class="faq-question w-full text-left bg-surface-container-lowest p-6 rounded-2xl border border-surface-container-high shadow-sm hover:border-primary transition-all flex justify-between items-center">
+                        <span class="font-headline font-bold text-lg text-primary">How do I check my admission status?</span>
+                        <span class="material-symbols-outlined text-primary transition-transform group-[.active]:rotate-180">expand_more</span>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="p-6 text-on-surface-variant leading-relaxed">
+                            You can check your admission status through the official JAMB CAPS portal or by visiting the NSUK undergraduate portal and entering your registration number. Be sure to accept your admission on both portals.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item group" data-category="admission">
+                    <button class="faq-question w-full text-left bg-surface-container-lowest p-6 rounded-2xl border border-surface-container-high shadow-sm hover:border-primary transition-all flex justify-between items-center">
+                        <span class="font-headline font-bold text-lg text-primary">When is the next Post-UTME?</span>
+                        <span class="material-symbols-outlined text-primary transition-transform group-[.active]:rotate-180">expand_more</span>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="p-6 text-on-surface-variant leading-relaxed">
+                            Post-UTME dates are typically announced between August and October each year. Please monitor the official university website (nsuk.edu.ng) for exact dates and registration procedures.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Finance -->
+                <div class="faq-item group" data-category="finance">
+                    <button class="faq-question w-full text-left bg-surface-container-lowest p-6 rounded-2xl border border-surface-container-high shadow-sm hover:border-primary transition-all flex justify-between items-center">
+                        <span class="font-headline font-bold text-lg text-primary">How do I pay my school fees?</span>
+                        <span class="material-symbols-outlined text-primary transition-transform group-[.active]:rotate-180">expand_more</span>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="p-6 text-on-surface-variant leading-relaxed">
+                            School fees are paid online through the NSUK student portal using the Remita platform. 
+                            <ol class="list-decimal ml-5 mt-2 space-y-1">
+                                <li>Log in to the portal.</li>
+                                <li>Navigate to "Fees Payment".</li>
+                                <li>Generate your RRR code.</li>
+                                <li>Proceed to pay via card or bank branch.</li>
+                            </ol>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item group" data-category="finance">
+                    <button class="faq-question w-full text-left bg-surface-container-lowest p-6 rounded-2xl border border-surface-container-high shadow-sm hover:border-primary transition-all flex justify-between items-center">
+                        <span class="font-headline font-bold text-lg text-primary">Can I pay my fees in installments?</span>
+                        <span class="material-symbols-outlined text-primary transition-transform group-[.active]:rotate-180">expand_more</span>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="p-6 text-on-surface-variant leading-relaxed">
+                            Currently, NSUK requires full payment of school fees for the session. However, you should check with the Bursary office or the student union for any special arrangements or scholarship programs that might be available.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic -->
+                <div class="faq-item group" data-category="academic">
+                    <button class="faq-question w-full text-left bg-surface-container-lowest p-6 rounded-2xl border border-surface-container-high shadow-sm hover:border-primary transition-all flex justify-between items-center">
+                        <span class="font-headline font-bold text-lg text-primary">How do I register for my courses?</span>
+                        <span class="material-symbols-outlined text-primary transition-transform group-[.active]:rotate-180">expand_more</span>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="p-6 text-on-surface-variant leading-relaxed">
+                            Course registration is done on the student portal after school fee payment. Ensure you consult with your Level Adviser before finalizing your registration to avoid errors.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-item group" data-category="academic">
+                    <button class="faq-question w-full text-left bg-surface-container-lowest p-6 rounded-2xl border border-surface-container-high shadow-sm hover:border-primary transition-all flex justify-between items-center">
+                        <span class="font-headline font-bold text-lg text-primary">Where is the Main Library located?</span>
+                        <span class="material-symbols-outlined text-primary transition-transform group-[.active]:rotate-180">expand_more</span>
+                    </button>
+                    <div class="faq-answer max-h-0 overflow-hidden transition-all duration-300 ease-in-out">
+                        <div class="p-6 text-on-surface-variant leading-relaxed">
+                            The NSUK Main Library is centrally located at the Main Campus in Keffi, easily accessible from the Faculty of Arts and Faculty of Science.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-primary rounded-3xl p-8 text-on-primary flex flex-col md:flex-row items-center justify-between gap-8">
+                <div>
+                    <h3 class="font-headline font-bold text-2xl mb-2">Can't find what you're looking for?</h3>
+                    <p class="font-body italic text-primary-fixed">Our virtual assistant is ready to help you with more specific questions.</p>
+                </div>
+                <a href="chat.html" class="bg-secondary-container text-on-secondary-container px-8 py-4 rounded-xl font-headline font-bold hover:scale-105 transition-transform text-center whitespace-nowrap">
+                    Start Chatting Now
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const faqItems = document.querySelectorAll('.faq-item');
+            const searchInput = document.getElementById('faq-search');
+            const filterButtons = document.querySelectorAll('.faq-filter');
+
+            // Accordion Logic
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                const answer = item.querySelector('.faq-answer');
+
+                question.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all others
+                    faqItems.forEach(otherItem => {
+                        otherItem.classList.remove('active');
+                        otherItem.querySelector('.faq-answer').style.maxHeight = null;
+                    });
+
+                    if (!isActive) {
+                        item.classList.add('active');
+                        answer.style.maxHeight = answer.scrollHeight + "px";
+                    }
+                });
+            });
+
+            // Search Logic
+            searchInput.addEventListener('input', (e) => {
+                const term = e.target.value.toLowerCase();
+                faqItems.forEach(item => {
+                    const text = item.textContent.toLowerCase();
+                    if (text.includes(term)) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+
+            // Filter Logic
+            filterButtons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const category = btn.getAttribute('data-category');
+                    
+                    // Update buttons
+                    filterButtons.forEach(b => {
+                        b.classList.remove('bg-primary', 'text-on-primary');
+                        b.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+                    });
+                    btn.classList.add('bg-primary', 'text-on-primary');
+                    btn.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+
+                    // Filter items
+                    faqItems.forEach(item => {
+                        if (category === 'all' || item.getAttribute('data-category') === category) {
+                            item.style.display = 'block';
+                        } else {
+                            item.style.display = 'none';
+                        }
+                    });
+                });
+            });
+        });
+    </script>
+
+    <footer class="w-full bg-[#ebefed] py-12 px-8 border-t border-surface-container-high">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex flex-col items-center md:items-start gap-2">
+                <span class="text-lg font-bold text-[#004d27] font-headline">NSUK Chatbot</span>
+                <p class="font-['Manrope'] text-[10px] uppercase tracking-widest text-primary font-bold">Developed by Isaiah Atnadu Micah</p>
+                <p class="font-['Manrope'] text-[10px] uppercase tracking-widest text-stone-500">
+                    © 2024 Nasarawa State University, Keffi.
+                </p>
+            </div>
+            <nav class="flex gap-6">
+                <a href="index.html" class="text-xs font-bold uppercase tracking-widest text-stone-500 hover:text-primary transition-colors">Home</a>
+                <a href="chat.html" class="text-xs font-bold uppercase tracking-widest text-stone-500 hover:text-primary transition-colors">Chat</a>
+                <a href="about.html" class="text-xs font-bold uppercase tracking-widest text-stone-500 hover:text-primary transition-colors">About</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
